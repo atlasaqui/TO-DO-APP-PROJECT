@@ -1,0 +1,32 @@
+.filters {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.filter-btn {
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+}
+
+.filter-btn.active {
+    background: rgba(124, 106, 255, 0.13);
+    color: #7c6aff;
+    border-color: rgba(124, 106, 255, 0.27);
+}
+
+.filter-btn:not(.active) {
+    background: transparent;
+    color: #6b6b80;
+}
+
+.filter-btn:not(.active):hover {
+    color: #a0a0b8;
+    background: rgba(255, 255, 255, 0.04);
+}
