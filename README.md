@@ -1,4 +1,4 @@
-# 📝 Minha Todo App — React + Vite
+# 📝TO-DO APP — React + Vite
 
 Aplicação de lista de tarefas desenvolvida como atividade prática de React.
 
